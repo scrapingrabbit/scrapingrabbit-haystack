@@ -33,7 +33,7 @@ result = agent.run(messages=[ChatMessage.from_user(
 print(result["messages"][-1].text)
 ```
 
-Without `include` you get all 31 tools; a short list helps the model choose and saves prompt tokens.
+Without `include` you get all 46 tools; a short list helps the model choose and saves prompt tokens.
 
 | Option | Default | |
 |---|---|---|
