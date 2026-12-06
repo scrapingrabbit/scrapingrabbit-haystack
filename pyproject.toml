@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "scrapingrabbit-haystack"
-version = "0.1.1"
+version = "0.1.2"
 description = "ScrapingRabbit for Haystack: one Tool per endpoint for Agents (video transcripts, social profiles, Amazon and Walmart products, Google results, SEO data) and a YouTube transcript fetcher that returns Documents."
 readme = "README.md"
 requires-python = ">=3.10"
@@ -24,7 +24,7 @@ classifiers = [
 ]
 dependencies = [
     "haystack-ai>=2.14.0",
-    "scrapingrabbit>=0.2.0,<1.0.0",
+    "scrapingrabbit>=0.3.1,<1.0.0",
 ]
 
 [project.urls]
