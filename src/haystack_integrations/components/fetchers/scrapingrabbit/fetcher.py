@@ -13,9 +13,9 @@ logger = logging.getLogger(__name__)
 class ScrapingRabbitTranscriptFetcher:
     """Fetches YouTube transcripts and returns one Document per video.
 
-    Each video costs 1 credit when it returns a transcript; failures are free. By default a video that fails (no
-    captions, private, bad link) is skipped with a warning and listed in `failed`, so one bad link doesn't stop a
-    batch; set raise_on_failure=True to stop instead.
+    Each video is charged only when it returns a transcript (credits per call: https://scrapingrabbit.com/pricing);
+    failures are free. By default a video that fails (no captions, private, bad link) is skipped with a warning and
+    listed in `failed`, so one bad link doesn't stop a batch; set raise_on_failure=True to stop instead.
     """
 
     def __init__(self, api_key: Secret = Secret.from_env_var("SCRAPINGRABBIT_API_KEY"), raise_on_failure: bool = False):

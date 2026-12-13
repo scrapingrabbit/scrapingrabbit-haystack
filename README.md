@@ -13,7 +13,7 @@ Both are built on the [`scrapingrabbit`](https://pypi.org/project/scrapingrabbit
 pip install scrapingrabbit-haystack
 ```
 
-Get an API key at [scrapingrabbit.com/login](https://scrapingrabbit.com/login) (100 free credits, no card) and set `SCRAPINGRABBIT_API_KEY`.
+Get an API key at [scrapingrabbit.com/login](https://scrapingrabbit.com/login) (1,000 free credits, no card) and set `SCRAPINGRABBIT_API_KEY`.
 
 ## Agent with tools
 
@@ -54,7 +54,7 @@ out["documents"]  # one Document per video: transcript text, meta url, video_id,
 out["failed"]     # videos that returned no transcript, with code and message (not charged)
 ```
 
-Each video costs 1 credit when it returns a transcript. Pass `raise_on_failure=True` to stop at the first failure instead of skipping it. It works in any pipeline, for example in front of a `DocumentSplitter` and a document writer.
+Each video is charged only when it returns a transcript (see [scrapingrabbit.com/pricing](https://scrapingrabbit.com/pricing) for credits per call). Pass `raise_on_failure=True` to stop at the first failure instead of skipping it. It works in any pipeline, for example in front of a `DocumentSplitter` and a document writer.
 
 ## Also available
 
