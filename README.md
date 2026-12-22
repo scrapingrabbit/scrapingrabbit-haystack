@@ -33,7 +33,7 @@ result = agent.run(messages=[ChatMessage.from_user(
 print(result["messages"][-1].text)
 ```
 
-Without `include` you get one tool per endpoint in the installed `scrapingrabbit` SDK: 144 tools in version 0.1.3 with the current SDK (0.4.0). A short list helps the model choose and saves prompt tokens.
+Without `include` you get one tool per endpoint in the installed `scrapingrabbit` SDK, well over 100 tools (`pip install -U scrapingrabbit` adds the newest ones). A short list helps the model choose and saves prompt tokens.
 
 | Option | Default | |
 |---|---|---|
